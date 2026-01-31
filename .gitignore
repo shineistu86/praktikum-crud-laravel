@@ -1,0 +1,56 @@
+# Created by https://www.gitignore.io/api/laravel
+# Edit at https://www.gitignore.io/?templates=laravel
+
+### Laravel ###
+# A template that ignores the Laravel framework's boilerplate.
+
+# Storage Folders
+/storage/*
+!/storage/*.key
+!/storage/*.crt
+!/storage/*.csr
+!/storage/*.pem
+!/storage/logs
+!/storage/framework/cache/data
+!/storage/framework/sessions
+!/storage/framework/testing
+!/storage/framework/views
+!/storage/framework/cache
+
+# Laravel 5 included a "bootstrap/cache" folder which should be ignored
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+!/bootstrap/cache/config.php
+!/bootstrap/cache/routes.php
+!/bootstrap/cache/services.php
+!/bootstrap/cache/packages.php
+
+# Laravel 5.4+ moved the compiled file
+/compiled.php
+/vendor
+
+# Environment
+.env
+!.env.example
+
+# Log
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHPUnit
+.phpunit.result.cache
+
+# PHP Server
+*.sql
+
+# IDE
+.vscode
+.idea
